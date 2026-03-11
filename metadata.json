@@ -1,0 +1,5 @@
+{
+  "name": "AI StudyMate",
+  "description": "An intelligent learning assistant for students to ask doubts, generate notes, and create quizzes instantly using AI.",
+  "requestFramePermissions": ["microphone"]
+}
